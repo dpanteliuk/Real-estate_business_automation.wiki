@@ -4,5 +4,5 @@
      * number of rooms;
      * district.
 1. **Updating and deleting estate records.**
-1. **Archiving information about concluded contracts.**
+1. **Storage the information about concluded contracts.**
 
