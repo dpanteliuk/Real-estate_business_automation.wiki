@@ -15,4 +15,5 @@
      * seller contacts; 
      * customer contacts;
      * date.
+1. **Removing realized property.**
 1. **Outputting the errors.**
