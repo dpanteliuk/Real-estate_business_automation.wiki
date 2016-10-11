@@ -3,7 +3,7 @@
      * owner contacts(phone, mail);
      * address;
      * price;
-     * property description (square, number of rooms).
+     * property description (area, number of rooms).
 1. **Opportunity to updating and deletion estate records.**
 1. **Property search in database by the following criteria:**
      * number of rooms.
