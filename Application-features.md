@@ -9,10 +9,10 @@
      * address;
      * price;
      * property description (area, number of rooms).
+1. **Deleting or updating existing records.**
 1. **Adding a record about contract:**
      * user information;
      * seller contacts; 
      * customer contacts;
      * date.
-1. **Deleting or updating existing records.**
 1. **Outputting the errors.**
