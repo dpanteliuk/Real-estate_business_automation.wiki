@@ -1,2 +1,2 @@
-## Welcome to the Real estate business automation wiki!
+## Welcome to the Real-estate business automation wiki!
 
