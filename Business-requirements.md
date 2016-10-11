@@ -15,4 +15,4 @@
      * user information;
      * seller contacts; 
      * customer contacts;
-     * date;
+     * date.
