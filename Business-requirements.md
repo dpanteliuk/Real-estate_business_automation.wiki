@@ -4,5 +4,5 @@
 1. **Property search in database by the following criteria:**
      * number of rooms;
      * district.
-1. **Archiving information about concluded contracts:**
+1. **Archiving information about concluded contracts.**
 
