@@ -14,7 +14,5 @@
      * seller contacts; 
      * customer contacts;
      * date.
-
 1. **Deleting or updating existing records.**
-
 1. **Outputting the errors.**
