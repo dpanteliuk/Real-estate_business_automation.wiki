@@ -1,0 +1,1 @@
+The idea is to automate the process of property search. Realtor gets an opportunity to create a database of property for sale or rent, and the further finding information therein.
