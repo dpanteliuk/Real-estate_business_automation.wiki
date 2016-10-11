@@ -1,4 +1,5 @@
 **1. Authorization form.**To operate in the system user must be logged in.
+
 **1. Outputting the estate list.**
 **1. Setting up the output criteria:**
      * number of rooms;
