@@ -11,5 +11,8 @@
      * address;
      * area;
      * number of rooms.
-1. **Archiving concluded contracts.**
-
+1. **Archiving information about concluded contracts:**
+     * user information;
+     * seller contacts; 
+     * customer contacts;
+     * date;
