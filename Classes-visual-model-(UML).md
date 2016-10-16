@@ -1,1 +1,1 @@
-![](https://vk.com/doc173849755_438273398?hash=02d837ba266387f82c&dl=98b7cb2730bcc4df4d)
+![](https://pp.vk.me/c637128/v637128755/115eb/6jWbvwyhUXQ.jpgd)
