@@ -1,1 +1,1 @@
-![](https://pp.vk.me/c637128/v637128755/115eb/6jWbvwyhUXQ.jpgd)
+![](https://pp.vk.me/c637128/v637128755/115eb/6jWbvwyhUXQ.jpg)
