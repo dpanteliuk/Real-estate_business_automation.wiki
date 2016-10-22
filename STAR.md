@@ -1,5 +1,4 @@
-1. 
-### Situation
+1. ### Situation
 ### Task
 ### Action
 ### Result
