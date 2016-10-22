@@ -1,4 +1,4 @@
-# 1. Database developing.
+# Database developing
 ### Situation. 
 Information about the apartments must be somewhere stored.
 
@@ -11,7 +11,7 @@ I created a database that contains 5 related tables, which will contain informat
 ### Result.
 Result is shown on the Database visual model
 
-# 1. View
+# View
 ### Situation. 
 Presenting information to the user must contain data from multiple tables.
 
@@ -23,3 +23,4 @@ I have developed a Model class for displaying data which consists of a set of En
 
 ### Result.
 Data access layer isolated from the business logic.
+
